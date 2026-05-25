@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Safe Spaces</string>
+    <string name="exit_message">Press again to exit the app</string>
+    <string name="splash_logo_desc">splash icon</string>
+</resources>
